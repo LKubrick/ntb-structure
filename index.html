@@ -168,12 +168,14 @@
 <div style="position:absolute; left:15.556%; top:91.5066%; width:30.000%; aspect-ratio:324/204; transform:rotate(-1.5deg); border:2px dashed #C9C2B6; border-radius:6px; display:flex; align-items:center; justify-content:center; text-align:center; font:16px Caveat, cursive; color:#8A847C; padding:10px; box-sizing:border-box;">the morning she left — concept to come</div>
 </div>
 </div>
-<div id="lightbox" style="display:none; position:fixed; inset:0; background:rgba(20,18,15,0.93); z-index:99; align-items:center; justify-content:center; cursor:zoom-out; padding:4vh 4vw; touch-action:pan-y;">
+<div id="lightbox" style="display:none; position:fixed; inset:0; background:rgba(20,18,15,0.93); z-index:99; flex-direction:column; align-items:center; justify-content:space-between; cursor:zoom-out; padding:2.4vh 4vw; box-sizing:border-box; touch-action:pan-y;">
 <button id="lb-prev" aria-label="Previous photo" style="position:fixed; left:2vw; top:50%; transform:translateY(-50%); z-index:101; width:56px; height:56px; border:none; border-radius:50%; background:rgba(255,255,255,0.14); color:#fff; font-size:30px; line-height:56px; cursor:pointer; -webkit-tap-highlight-color:transparent;">&#8249;</button>
 <button id="lb-next" aria-label="Next photo" style="position:fixed; right:2vw; top:50%; transform:translateY(-50%); z-index:101; width:56px; height:56px; border:none; border-radius:50%; background:rgba(255,255,255,0.14); color:#fff; font-size:30px; line-height:56px; cursor:pointer; -webkit-tap-highlight-color:transparent;">&#8250;</button>
-<img id="lightbox-img" src="" alt="" style="max-width:100%; max-height:80vh; box-shadow:0 12px 60px rgba(0,0,0,0.6); background:#fff; padding:10px; box-sizing:border-box;">
-<div id="lightbox-cap" style="position:fixed; left:50%; transform:translateX(-50%); bottom:2.4vh; max-width:88vw; z-index:101; padding:6px 16px; border-radius:20px; background:rgba(20,18,15,0.66); text-align:center; color:#F4F1EB; font-family:Caveat, cursive; font-size:24px; line-height:1.2;"></div>
-<div id="lightbox-count" style="position:fixed; left:50%; transform:translateX(-50%); top:2.4vh; z-index:101; padding:3px 12px; border-radius:14px; background:rgba(20,18,15,0.55); text-align:center; color:#D8D2C7; font-family:Karla, sans-serif; font-size:13px; letter-spacing:2px;"></div>
+<div id="lightbox-count" style="flex:none; padding:3px 12px; border-radius:14px; background:rgba(20,18,15,0.55); color:#D8D2C7; font-family:Karla, sans-serif; font-size:13px; letter-spacing:2px;"></div>
+<div style="flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center; width:100%; padding:1.2vh 0;">
+<img id="lightbox-img" src="" alt="" style="max-width:100%; max-height:100%; object-fit:contain; box-shadow:0 12px 60px rgba(0,0,0,0.6); background:#fff; padding:10px; box-sizing:border-box;">
+</div>
+<div id="lightbox-cap" style="flex:none; max-width:88vw; padding:6px 16px; border-radius:20px; background:rgba(20,18,15,0.66); text-align:center; color:#F4F1EB; font-family:Caveat, cursive; font-size:24px; line-height:1.2;"></div>
 </div>
 <script>
 (function(){
